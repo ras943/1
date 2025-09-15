@@ -1,0 +1,5 @@
+{
+  "name": "AI Text Generator Pro",
+  "description": "A powerful and intuitive AI-powered text generation application. Provide a prompt, tune the parameters, and let the AI craft compelling content for you. Features include adjustable creativity, output length, and options to download or copy the generated text.",
+  "requestFramePermissions": []
+}
